@@ -1,0 +1,93 @@
+[
+  {
+    "company_name": "Stripe",
+    "slug": "stripe",
+    "linkedin_url": "https://www.linkedin.com/company/stripe/",
+    "tagline": "Financial infrastructure for the internet",
+    "description": "Stripe is a financial infrastructure platform for businesses. Millions of companies use Stripe to accept payments, grow revenue, and accelerate new business opportunities.",
+    "industry": "Software Development",
+    "company_type": "Privately Held",
+    "company_size": "5,001-10,000 employees",
+    "employee_count": 8412,
+    "employee_count_source": "ldjson_exact",
+    "specialties": ["Payments", "Billing", "Fraud Prevention", "APIs", "Financial Infrastructure"],
+    "website": "https://stripe.com",
+    "hq_address": "354 Oyster Point Blvd, South San Francisco, CA 94080, US",
+    "hq": {
+      "street": "354 Oyster Point Blvd",
+      "city": "South San Francisco",
+      "region": "CA",
+      "postal": "94080",
+      "country": "US"
+    },
+    "logo_url": "https://media.licdn.com/dms/image/example/stripe-logo.png",
+    "follower_count": 1284310,
+    "funding": {
+      "total_rounds": 12,
+      "last_round_type": "Series I",
+      "last_round_date": "2023-03-14",
+      "last_round_amount": "$6.5B",
+      "investors": ["Sequoia Capital", "Andreessen Horowitz", "General Catalyst"],
+      "additional_investors_count": 34,
+      "crunchbase_url": "https://www.crunchbase.com/organization/stripe"
+    },
+    "featured_employee_ids": ["patrickcollison", "johncollison", "willgaybrick", "jeanne-degussa"],
+    "featured_employees": [],
+    "founded_year": 2010,
+    "scraped_at": "2026-08-11T09:00:00Z",
+    "parse_source": "ldjson",
+    "parse_confidence": 1.0,
+    "warnings": []
+  },
+  {
+    "company_name": "Stripe",
+    "slug": "stripe",
+    "linkedin_url": "https://www.linkedin.com/company/stripe/",
+    "tagline": "Financial infrastructure for the internet",
+    "description": "Stripe is a financial infrastructure platform for businesses. Millions of companies use Stripe to accept payments, grow revenue, and accelerate new business opportunities.",
+    "industry": "Software Development",
+    "company_type": "Privately Held",
+    "company_size": "5,001-10,000 employees",
+    "employee_count": 8412,
+    "employee_count_source": "ldjson_exact",
+    "specialties": ["Payments", "Billing", "Fraud Prevention", "APIs", "Financial Infrastructure"],
+    "website": "https://stripe.com",
+    "hq_address": "354 Oyster Point Blvd, South San Francisco, CA 94080, US",
+    "hq": {
+      "street": "354 Oyster Point Blvd",
+      "city": "South San Francisco",
+      "region": "CA",
+      "postal": "94080",
+      "country": "US"
+    },
+    "logo_url": "https://media.licdn.com/dms/image/example/stripe-logo.png",
+    "follower_count": 1284310,
+    "funding": {
+      "total_rounds": 12,
+      "last_round_type": "Series I",
+      "last_round_date": "2023-03-14",
+      "last_round_amount": "$6.5B",
+      "investors": ["Sequoia Capital", "Andreessen Horowitz", "General Catalyst"],
+      "additional_investors_count": 34,
+      "crunchbase_url": "https://www.crunchbase.com/organization/stripe"
+    },
+    "featured_employee_ids": ["patrickcollison", "johncollison", "willgaybrick", "jeanne-degussa"],
+    "featured_employees": [
+      {
+        "full_name": "Patrick Collison",
+        "headline": "Co-Founder and CEO at Stripe",
+        "location": "San Francisco, California, United States",
+        "current_title": "Co-Founder and CEO",
+        "current_company": "Stripe",
+        "profile_url": "https://www.linkedin.com/in/patrickcollison",
+        "photo_url": "https://media.licdn.com/dms/image/example/patrick.jpg",
+        "followers": 512340
+      }
+    ],
+    "founded_year": 2010,
+    "scraped_at": "2026-08-11T09:05:00Z",
+    "parse_source": "ldjson",
+    "parse_confidence": 1.0,
+    "warnings": []
+  }
+]

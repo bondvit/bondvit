@@ -1,0 +1,27 @@
+[
+  {
+    "job_id": "92375144",
+    "title": "Graduate AI Engineer",
+    "company": "Earth AI",
+    "location": "Alexandria, Sydney NSW",
+    "area": "All Sydney NSW",
+    "country_code": "AU",
+    "remote_type": "onsite",
+    "seniority": "entry",
+    "salary": "$80,000 – $95,000 per year",
+    "work_type": "Full time",
+    "listing_date": "2026-05-28T02:11:02+00:00",
+    "url": "https://au.seek.com/job/92375144",
+    "teaser": "Earth AI is seeking a graduate to early-career AI Engineer to join our AI & Geoscience team.",
+    "classification": "Information & Communication Technology",
+    "subclassification": "Engineering - Software",
+    "is_featured": true,
+    "bullet_points": [],
+    "description_html": null,
+    "description_text": null,
+    "global_id": "seek:92375144",
+    "parse_confidence": 1.0,
+    "warnings": [],
+    "scraped_at": "2026-08-11T09:00:00+00:00"
+  }
+]
